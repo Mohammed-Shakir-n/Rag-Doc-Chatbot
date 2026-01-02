@@ -1,0 +1,9 @@
+streamlit
+langchain==0.3.0
+langchain-community==0.3.0
+langchain-huggingface
+langchain-google-genai
+sentence-transformers
+faiss-cpu
+tiktoken
+requests
